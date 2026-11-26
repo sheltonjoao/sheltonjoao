@@ -1,11 +1,11 @@
 <h1 align="center">About me Shelton João</h1>
 <h3 align="center">I’m an economist with experience spanning financial auditing, supply chain management, consulting, and economic research. I hold a Master of Economics in Economic Development from Ritsumeikan University in Japan, where my research examined the effectiveness of renewable energy policies across African countries. I’m currently pursuing a PhD in Innovation, Economics, Governance and Sustainable Development at UNU-MERIT, a joint institute of the United Nations University and Maastricht University in the Netherlands. My doctoral research explores how digital connectivity shapes economic diversification, structural transformation, and sustainable development in developing economies..</h3>
 
-- 📫 How to reach me **joao@merit.unu.edu**
-
--**sheltonc.joao@gmail.com**
+- 📫 How to reach me  **joao@merit.unu.edu**
 
 - **shelton.joao@maastrichtuniversity.nl**
+
+-**sheltonc.joao@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
